@@ -1,11 +1,11 @@
 {
-  "version": "1.6.18",
-  "notes": "See release notes at https://github.com/NotifyYouInc/scoutify-windows-releases/releases/tag/v1.6.18",
-  "pub_date": "2026-11-25T09:25:02Z",
+  "version": "1.6.19",
+  "notes": "See release notes at https://github.com/NotifyYouInc/scoutify-windows-releases/releases/tag/v1.6.19",
+  "pub_date": "2026-12-05T18:10:03Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWWQ2SlROazhNa0IwWGVpejZQc3Exc0JrelVzZ0ZNZUFTTXoyK3pzRjRxbUdjakphZURaaTZpaXNXb1BpR1FXaWlQRjRudHJYUWpqbzErVUsrQnJtWlNVUHF6SXdmOFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTk4NzAyCWZpbGU6U2NvdXRpZnlfMS42LjE4X3g2NC1zZXR1cC5leGUKcFFqTEJGT0FZMGN6WFMwTEdhQzlMZS90b05aYjA5YmdpNTY3dm1PQVJKd2tuK1YrMm0xcTRBdWhUK0xxS2tDN0FxSUxndUw2QzRreE8vVVMzZ3IrQmc9PQo=",
-      "url": "https://github.com/NotifyYouInc/scoutify-windows-releases/releases/download/v1.6.18/Scoutify_1.6.18_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWWQ2SlROazhNa000WFkxZEU2WDZCVU4xczlzYkxma0FiRi94eXRKQUUraG9qSm5GdjIrK3lmamttakVpcW9LeVVxN1pTQllDcjZ6Q3d5ZnU5eXZPcmx4eW1GR1doRkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk0MjAzCWZpbGU6U2NvdXRpZnlfMS42LjE5X3g2NC1zZXR1cC5leGUKNnpIQUliNmY1Tmk0dW9PVWVBN1dzUXpPdXBwaFFVZ28xMTRsYktEZFQ3SDR3VWJVZytockFGMFgyUDBWbDhIQkNYV3FGMlZ5K2RINllYMGs1d2MyQUE9PQo=",
+      "url": "https://github.com/NotifyYouInc/scoutify-windows-releases/releases/download/v1.6.19/Scoutify_1.6.19_x64-setup.exe"
     }
   }
 }
